@@ -1064,7 +1064,7 @@ nav ul li a:hover {
   .values .values-features {
     grid-template-columns: 1fr;
   }
-
+}
  
 /* FIX: VALUES SECTION LAYOUT */
 
@@ -1528,7 +1528,6 @@ nav ul li a:hover {
     text-align: center;
 }
 
-}
 .pricing-btn {
   padding: 16px 56px;
   background-color: var(--primary-color);
